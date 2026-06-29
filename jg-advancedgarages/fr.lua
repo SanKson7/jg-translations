@@ -3,11 +3,11 @@ Locales = Locales or {}
 Locales['fr'] = {
   yes = "Oui",
   no = "Non",
-  garage = "Garage",
-  jobGarage = "Garage métier",
-  gangGarage = "Garage Gang",
+  garage = "Garage Public",
+  jobGarage = "Garage de Société",
+  gangGarage = "Garage de Gang",
   player = "Joueurs",
-  impound = "Fourriere",
+  impound = "Fourrière",
   inGarage = "Dans le garage",
   notInGarage = "Pas dans le garage",
   car = "Voiture",
@@ -20,7 +20,7 @@ Locales['fr'] = {
   days = "Jours",
   hour = "Heure",
   hours = "Heures",
-  mins = "mins",
+  mins = "Minutes",
 
   -- User Interface
   noVehicles = "Il n'y a aucun véhicule dans ce garage",
